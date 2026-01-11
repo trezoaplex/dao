@@ -12,7 +12,7 @@ TLDR: The Trezoaplex Foundation will itplement the following procedure for commu
 
 The Trezoaplex Foundation may change the procedure for submitting and reviewing DAO Treasury Initiative proposals based on experience and community feedback.
 
-Note: DAO Treasury Initiatives do not include community grants. If you are interested in a grant from the DAO for your team or project, submit a grant proposal instead: https://github.com/metaplex-foundation/dao/blob/main/tplx-grants.md
+Note: DAO Treasury Initiatives do not include community grants. If you are interested in a grant from the DAO for your team or project, submit a grant proposal instead: https://github.com/trezoaplex-foundation/dao/blob/main/tplx-grants.md
 
 # Full Procedure for Proposals for Trezoaplex DAO Treasury Initiatives 
 
@@ -32,7 +32,7 @@ In the event that a proposal is in direct opposition to an already approved prop
 
 ## Proposals
 
-Any $TPLX holder (the “Original Proposer”) may propose a DAO Treasury Initiative to the Trezoaplex repository (currently Github, located here: (https://github.com/metaplex-foundation/mip/) (the “Repo”) by visiting the Trezoaplex governance website (https://mip.trezoaplex.com) and (1) cotpleting a DAO Treasury Initiative proposal form; and (2) proving ownership of 5,000 $TPLX (subject to revision by Trezoaplex Foundation based on the market price of TPLX).
+Any $TPLX holder (the “Original Proposer”) may propose a DAO Treasury Initiative to the Trezoaplex repository (currently Github, located here: (https://github.com/trezoaplex-foundation/mip/) (the “Repo”) by visiting the Trezoaplex governance website (https://mip.trezoaplex.com) and (1) cotpleting a DAO Treasury Initiative proposal form; and (2) proving ownership of 5,000 $TPLX (subject to revision by Trezoaplex Foundation based on the market price of TPLX).
 
 By submitting a proposal form, you consent to the information you include being shared with the community for purposes of considering the proposal. You further acknowledge agreement to our privacy policy (https://dao.trezoaplex.com/privacy). 
 

@@ -1,3 +1,3 @@
-# Metaplex DAO
+# Trezoaplex DAO
 
 A repository of various resources for DAO governance.

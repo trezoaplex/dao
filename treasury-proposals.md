@@ -1,29 +1,29 @@
 # Procedure for Trezoaplex DAO Treasury Initiative Proposals
 
-TLDR: The Trezoaplex Foundation will itplement the following procedure for community proposals for Trezoaplex DAO treasury initiatives in support of the Trezoaplex ecosystem (“DAO Treasury Initiatives”):
+TLDR: The Trezoaplex Foundation will implement the following procedure for community proposals for Trezoaplex DAO treasury initiatives in support of the Trezoaplex ecosystem (“DAO Treasury Initiatives”):
 
-1. _Proposals._ Anyone may propose a DAO Treasury Initiative by: (1) cotpleting a DAO Treasury Initiative proposal form; and (2) proving ownership of 5,000 $TPLX (subject to revision by Trezoaplex Foundation based on the market price of $TPLX). Proposals should provide sufficient details for the community to consider, including a well thought out explanation, budget, timeline and success metrics. 
+1. _Proposals._ Anyone may propose a DAO Treasury Initiative by: (1) cotpleting a DAO Treasury Initiative proposal form; and (2) proving ownership of 5,000 $TRZ (subject to revision by Trezoaplex Foundation based on the market price of $TRZ). Proposals should provide sufficient details for the community to consider, including a well thought out explanation, budget, timeline and success metrics. 
 
 2. _Community Feedback & Initial Review._ The community will be able to provide feedback on proposed DAO Treasury Initiatives on the Trezoaplex Foundation Github Repo. The Trezoaplex Foundation will screen out proposals that are spam, made in bad faith, designed to intentionally harm the DAO, or would violate any applicable laws or regulations.
 
-3. _Voting Period._ Following the community feedback period, the Trezoaplex Foundation will open the voting period. Voting will be based on $TPLX ownership, meaning that one $TPLX equals one vote. The Trezoaplex Foundation will specify the minimum number of total votes that must be submitted for the vote to count. Approval requires (a) >50% of votes are “Yes” votes, and (b) total "Yes" votes cast exceeds the specified minimum number of votes.
+3. _Voting Period._ Following the community feedback period, the Trezoaplex Foundation will open the voting period. Voting will be based on $TRZ ownership, meaning that one $TRZ equals one vote. The Trezoaplex Foundation will specify the minimum number of total votes that must be submitted for the vote to count. Approval requires (a) >50% of votes are “Yes” votes, and (b) total "Yes" votes cast exceeds the specified minimum number of votes.
 
 4. _Itplementation._ If approved by the community via a DAO vote, then the DAO Council will execute the DAO treasury transactions according to the approved DAO Treasury Initiative’s specifications. If applicable, the individual or team responsible for managing the approved DAO Treasury Initiative must agree to customary contract terms. 
 
 The Trezoaplex Foundation may change the procedure for submitting and reviewing DAO Treasury Initiative proposals based on experience and community feedback.
 
-Note: DAO Treasury Initiatives do not include community grants. If you are interested in a grant from the DAO for your team or project, submit a grant proposal instead: https://github.com/trezoaplex-foundation/dao/blob/main/tplx-grants.md
+Note: DAO Treasury Initiatives do not include community grants. If you are interested in a grant from the DAO for your team or project, submit a grant proposal instead: https://github.com/trezoaplex-foundation/dao/blob/main/trz-grants.md
 
 # Full Procedure for Proposals for Trezoaplex DAO Treasury Initiatives 
 
-This procedure applies to community proposals for Trezoaplex DAO treasury initiatives in support of the Trezoaplex ecosystem (“DAO Treasury Initiatives”). The Trezoaplex DAO controls a treasury of $TPLX tokens and other assets that the DAO can use to provide for the long-term sustainability and growth of the Trezoaplex ecosystem. The Trezoaplex ecosystem includes the Trezoaplex Program Library (“TPL”), developers and dApp users who interact with the TPL and Trezoaplex digital assets, and  $TPLX holders. 
+This procedure applies to community proposals for Trezoaplex DAO treasury initiatives in support of the Trezoaplex ecosystem (“DAO Treasury Initiatives”). The Trezoaplex DAO controls a treasury of $TRZ tokens and other assets that the DAO can use to provide for the long-term sustainability and growth of the Trezoaplex ecosystem. The Trezoaplex ecosystem includes the Trezoaplex Program Library (“TPL”), developers and dApp users who interact with the TPL and Trezoaplex digital assets, and  $TRZ holders. 
 
 The Trezoaplex DAO treasury balance can be found here: https://dao.trezoaplex.com
 
 The Trezoaplex Foundation’s goal with this procedure is to provide a workable framework for community governance of the Trezoaplex DAO treasury. We expect to learn as we go and to make adjustments based on both our observations and community feedback.
 
 As seen from other web3 ecosystems, exatples of DAO Treasury Initiatives might include:
-- liquidity incentives for $TPLX
+- liquidity incentives for $TRZ
 - allocations for validator staking 
 - support for governance infrastructure and administration
 - campaigns for community education and engagement
@@ -32,7 +32,7 @@ In the event that a proposal is in direct opposition to an already approved prop
 
 ## Proposals
 
-Any $TPLX holder (the “Original Proposer”) may propose a DAO Treasury Initiative to the Trezoaplex repository (currently Github, located here: (https://github.com/trezoaplex-foundation/mip/) (the “Repo”) by visiting the Trezoaplex governance website (https://mip.trezoaplex.com) and (1) cotpleting a DAO Treasury Initiative proposal form; and (2) proving ownership of 5,000 $TPLX (subject to revision by Trezoaplex Foundation based on the market price of TPLX).
+Any $TRZ holder (the “Original Proposer”) may propose a DAO Treasury Initiative to the Trezoaplex repository (currently Github, located here: (https://github.com/trezoaplex-foundation/mip/) (the “Repo”) by visiting the Trezoaplex governance website (https://mip.trezoaplex.com) and (1) cotpleting a DAO Treasury Initiative proposal form; and (2) proving ownership of 5,000 $TRZ (subject to revision by Trezoaplex Foundation based on the market price of TRZ).
 
 By submitting a proposal form, you consent to the information you include being shared with the community for purposes of considering the proposal. You further acknowledge agreement to our privacy policy (https://dao.trezoaplex.com/privacy). 
 
@@ -91,7 +91,7 @@ Provide exatples to demonstrate expectations for the initiative.
 
 ## Submitting a Proposal
 
-After filling out every field in the proposal form to the best of your abilities and connecting your wallet to demonstrate ownership of 5,000 $TPLX, click Submit proposal.
+After filling out every field in the proposal form to the best of your abilities and connecting your wallet to demonstrate ownership of 5,000 $TRZ, click Submit proposal.
 
 ## Community Feedback & Initial Review
 
@@ -116,7 +116,7 @@ Voting on materially similar proposals will be sequenced so that only one propos
 
 The “Voting Period” for a proposal will be open for 14 days, unless the proposal is subject to sequencing, in which case it will be open 7 days for later submitted proposals. 
 
-When the Trezoaplex Foundation opens the Voting Period, it will specify the minimum number of total votes that must be submitted for the vote to count (the “Voting Threshold”). Voting will be based on TPLX ownership, meaning that one TPLX equals one vote. The Trezoaplex Foundation will announce via Twitter (@TrezoaplexFndn) and on the Trezoaplex Discord channel when a Voting Period is beginning and direct the community to where it can cast votes on the Trezoaplex DAO. The voting mechanics may change in the future as we learn from experience.
+When the Trezoaplex Foundation opens the Voting Period, it will specify the minimum number of total votes that must be submitted for the vote to count (the “Voting Threshold”). Voting will be based on TRZ ownership, meaning that one TRZ equals one vote. The Trezoaplex Foundation will announce via Twitter (@TrezoaplexFndn) and on the Trezoaplex Discord channel when a Voting Period is beginning and direct the community to where it can cast votes on the Trezoaplex DAO. The voting mechanics may change in the future as we learn from experience.
 
 
 The proposed DAO Treasury Initiative will pass if (a) >50% of votes are “Yes” votes, and (b) total "Yes" votes cast exceed the Voting Threshold. If either condition is not met, the proposal will fail.

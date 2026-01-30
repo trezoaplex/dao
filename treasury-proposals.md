@@ -12,7 +12,7 @@ TLDR: The Trezoaplex Foundation will implement the following procedure for commu
 
 The Trezoaplex Foundation may change the procedure for submitting and reviewing DAO Treasury Initiative proposals based on experience and community feedback.
 
-Note: DAO Treasury Initiatives do not include community grants. If you are interested in a grant from the DAO for your team or project, submit a grant proposal instead: https://github.com/trezoaplex-foundation/dao/blob/main/trz-grants.md
+Note: DAO Treasury Initiatives do not include community grants. If you are interested in a grant from the DAO for your team or trezoa, submit a grant proposal instead: https://github.com/trezoaplex-foundation/dao/blob/main/trz-grants.md
 
 # Full Procedure for Proposals for Trezoaplex DAO Treasury Initiatives 
 
